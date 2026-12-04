@@ -127,6 +127,7 @@ Fix override injector concurrency issue
 Fix shutdown race in AbstractLodRequestState
 
 fix DH world gen not finding biomes for pre-existing chunks on MC 1.21.1 (and potentially other MC versions as well)
+
 ## 9004764
 
 Highlights:
