@@ -13,8 +13,23 @@
   "sourceUrl": "https://github.com/ClarisseGilles/ClarisseGilles.github.io",
   "sourceDirectory": "changelogs/1.21.1/neoforge/distant-horizons",
   "changelogUrl": "https://clarissegilles.github.io/changelogs/1.21.1/neoforge/distant-horizons/CHANGELOG.md",
-  "updatedAt": "2026-12-03T06:50:11+00:00",
+  "updatedAt": "2026-12-04T07:41:05+00:00",
   "releases": [
+    {
+      "version": "10023969",
+      "releaseTimestamp": "2026-12-03T23:47:11.07Z",
+      "changelogUrl": "https://www.curseforge.com/minecraft/mc-mods/distant-horizons/files/10023969",
+      "displayName": "3.4.0 - 1.21.1 neo/fabric",
+      "fileName": "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "1.21.1",
+        "NeoForge",
+        "Server"
+      ],
+      "modLoaders": []
+    },
     {
       "version": "9004764",
       "releaseTimestamp": "2026-09-29T00:02:01.137Z",
