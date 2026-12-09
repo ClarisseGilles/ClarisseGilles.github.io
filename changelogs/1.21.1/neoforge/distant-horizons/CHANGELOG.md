@@ -39,6 +39,7 @@ Remove raw OpenGL rendering for MC 26.4
 All older MC versions still have raw OpenGL rendering
 
 This is in preparation for MC moving fully to Vulkan
+
 ## 10023969
 
 Highlights:
