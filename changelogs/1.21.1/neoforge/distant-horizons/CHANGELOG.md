@@ -1,5 +1,44 @@
 # Distant Horizons (NeoForge 1.21.1)
 
+## 10154168
+
+Highlights:
+
+Add MC 26.4 support
+
+Improve LOD loading speed
+
+Improve LOD loading speed when zooming in
+
+Full Changelog
+
+Additions:
+
+MC 26.4 support
+
+Improvements:
+
+Improve chunk -> LOD building performance for BigGlobe worlds
+
+Optimize render loading
+
+Reworked zoom and LOD render load priority
+LODs will now start loading directly where the camera is looking
+
+Changes:
+
+Updated ZStd library 1.5 -> 1.6
+
+Bug Fixes:
+
+Fix corrupted LOD data not being deleted
+
+Removals:
+
+Remove raw OpenGL rendering for MC 26.4
+All older MC versions still have raw OpenGL rendering
+
+This is in preparation for MC moving fully to Vulkan
 ## 10023969
 
 Highlights:
