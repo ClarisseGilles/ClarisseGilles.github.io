@@ -1,5 +1,8 @@
 # Simple Voice Chat (NeoForge 1.21.1)
 
+## 10250673
+
+Fixed voice chat icons not hidden when hiding the HUD
 ## 9350472
 
 Don't disconnect clients when receiving invalid data
