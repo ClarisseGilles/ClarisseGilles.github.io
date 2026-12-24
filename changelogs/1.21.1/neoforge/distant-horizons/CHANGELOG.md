@@ -1,5 +1,91 @@
 # Distant Horizons (NeoForge 1.21.1)
 
+## 10567583
+
+Highlights:
+
+Upped API version 7.3.0 -> 7.4.0
+
+Add MC 26.4.1 support
+
+Reduce VRAM usage by ~66%
+Iris requires an update in order to see these savings when using shaders on newer MC versions
+
+Using Iris on an older MC version will result in these savings not being present for compatibility reasons
+
+Increased the max render distance to allow rendering the entire world
+
+Added tree, structure, and foliage generation to surface generation
+
+Significantly improved surface world gen speed for Minecraft 1.19.2 and newer
+
+New BlockID API for shader mods like Iris (needs Iris support)
+
+Accurate glass rendering
+
+Plant model offsets and connected fences in 1.12.2
+
+Known Issues
+
+The world gen ETA is extremely inaccurate for Surface generation
+
+Full Changelog
+
+Additions:
+
+MC 26.4.1 support
+
+Tree, structure, and foliage generation to surface generation
+
+Saved LODs only mode for servers
+A server can be set to only send the LODs it already has, without generating new ones for players
+
+F3+U frustum capture debug keybind
+
+Show VRAM usage and LOD buffer count in F3
+
+1.12.2 model offsets
+
+Chat messages for world import errors
+
+New BlockID API for shader mods like Iris (needs Iris support)
+
+Improvements:
+
+New vertex format lowers LOD buffer VRAM usage by ~66%
+Iris requires an update in order to see these savings when using shaders on newer MC versions
+
+Using Iris on an older MC version will result in these savings not being present for compatibility reasons
+
+Increased max render distance radius from 4096 chunks to 2 million chunks
+A 2 million chunk radius is the entire Minecraft world
+
+Increased the lowest possible LOD detail level from 8 to 20
+This allows rendering the entire Minecraft world at the medium quality preset and allows for faster world generation
+
+Significantly improved surface world gen speed for Minecraft 1.19.2 and newer
+
+Glass, stained glass, and water now render per-pixel transparency
+
+Fences, walls, and other connected models now connect across chunk borders in 1.12.2
+
+Changes:
+
+Increased max render distance radius from 4096 chunks to 2 million chunks
+
+Top face of blocks no longer use the LOD color when their texture is overwritten by the API
+
+World import error log is only logged once instead of for every failed chunk
+
+Bug Fixes:
+
+Chunk update tasks no longer grow infinitely when flying faster than the CPU can keep up
+
+Zooming no longer causes rendering errors on OpenGL for 1.21.11 through 26.3
+
+Generic objects (beacons, and clouds) now report the correct materials on OpenGL
+
+Fixed missing server commands on 26.4
 ## 10154168
 
 Highlights:
