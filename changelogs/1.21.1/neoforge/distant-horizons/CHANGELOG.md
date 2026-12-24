@@ -86,6 +86,7 @@ Zooming no longer causes rendering errors on OpenGL for 1.21.11 through 26.3
 Generic objects (beacons, and clouds) now report the correct materials on OpenGL
 
 Fixed missing server commands on 26.4
+
 ## 10154168
 
 Highlights:
