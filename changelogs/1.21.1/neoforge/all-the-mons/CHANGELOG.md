@@ -1,5 +1,42 @@
 # All the Mons (NeoForge 1.21.1)
 
+## 10651039
+
+[Detailed changelog](https://github.com/AllTheMods/All-the-Mons/blob/main/CHANGELOG.md)
+
+Changelog
+
+2.3.0 makes theLegendary Monuments Dojo, Mustard andCalyrexbattles start, andDialgastands the right way up again.Fossil dig site questsalso count dig sites where Lootr has taken over the Suspicious Sand and Gravel.
+
+The Farming for Blockheads market sells ten more Productive Farming crops, swimming works like vanilla again, and 108 mods are updated.
+
+Pack changes
+
+Legendary Monuments' Dojo trainers, Mustard and the Crown Shrine Calyrex start their battles instead of doing nothing (#800, #803) (LobsterJonn)
+
+The Dojo's Water Kouhai has a team to battle with, and Mustard's dialogue after you beat him works (#800, #803) (LobsterJonn)
+
+Dialga and Origin Dialga no longer render upside down, dark and sunk into the ground (#801) (LobsterJonn)
+
+Fossil dig site quests count brushing the Suspicious Sand and Gravel that Lootr places (#807) (LobsterJonn)
+
+Brushing a Pokémon no longer destroys an unbreakable brush such as the Allthemodium Brush (#810) (LobsterJonn)
+
+Experience for catching a Pokémon goes to the first party member that isn't fainted, instead of always the first slot (#798) (LobsterJonn)
+
+The Farming for Blockheads market sells ten more Productive Farming crops: artichoke, asparagus, konjac, malanga, okra, sea buckthorn, water caltrop, water chestnut, watercress and yam (#808) (LobsterJonn)
+
+Bonemeal on grass grows Productive Farming's flowers too (#808) (LobsterJonn)
+
+Swimming works like vanilla again: Amendments no longer holds you at the surface or limits jumping out of shallow water (LobsterJonn)
+
+Removed Sauce Lib's Grand and Supreme Experience Gems, whose recipes conflicted with Ars Technica's (#809) (item4)
+
+AE Infinity Booster cards in a Wireless Access Point no longer keep chunks loaded (Jmpp2909)
+
+Neoforge Version is21.1.268
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 ## 9900138
 
 [Detailed changelog](https://github.com/AllTheMods/All-the-Mons/blob/main/CHANGELOG.md)

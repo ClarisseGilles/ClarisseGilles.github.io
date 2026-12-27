@@ -13,8 +13,20 @@
   "sourceUrl": "https://github.com/ClarisseGilles/ClarisseGilles.github.io",
   "sourceDirectory": "changelogs/1.21.1/neoforge/all-the-mons",
   "changelogUrl": "https://clarissegilles.github.io/changelogs/1.21.1/neoforge/all-the-mons/CHANGELOG.md",
-  "updatedAt": "2026-12-27T12:57:01+00:00",
+  "updatedAt": "2026-12-27T22:01:08+00:00",
   "releases": [
+    {
+      "version": "10651039",
+      "releaseTimestamp": "2026-12-27T13:58:12.5Z",
+      "changelogUrl": "https://www.curseforge.com/minecraft/modpacks/all-the-mons/files/10651039",
+      "displayName": "All the Mons-2.3.0",
+      "fileName": "All-the-Mons-2.3.0.zip",
+      "gameVersions": [
+        "1.21.1",
+        "NeoForge"
+      ],
+      "modLoaders": []
+    },
     {
       "version": "9900138",
       "releaseTimestamp": "2026-11-29T14:06:53.163Z",
