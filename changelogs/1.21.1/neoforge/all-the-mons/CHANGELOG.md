@@ -37,6 +37,7 @@ AE Infinity Booster cards in a Wireless Access Point no longer keep chunks loade
 Neoforge Version is21.1.268
 
 ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
 ## 9900138
 
 [Detailed changelog](https://github.com/AllTheMods/All-the-Mons/blob/main/CHANGELOG.md)
